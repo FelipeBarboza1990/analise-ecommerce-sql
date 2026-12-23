@@ -1,0 +1,11 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados brutos (64 MB, baixados por python -m src.extract) e banco gerado pelo pipeline
+data/
+
+# Segredos (o projeto não usa, mas por garantia)
+.env
